@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel CM Residency | Best Stay in Raichur</title>
+    <meta name="description" content="Affordable luxury at Hotel CM Residency, Raichur. Near Chandra Mouleshwara Circle. Book AC/Non-AC rooms now.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="manifest" href="manifest.json">
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <section class="h-screen bg-cover bg-center flex items-center justify-center text-white" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80');">
+        <div class="text-center px-4">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Hotel CM Residency</h1>
+            <p class="text-xl mb-8">Comfort & Convenience in the Heart of Raichur</p>
+            <a href="https://wa.me/91XXXXXXXXXX" class="bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-3 px-8 rounded-full transition">Book via WhatsApp</a>
+        </div>
+    </section>
+
+    <section class="py-16 px-6 max-w-5xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-10 text-blue-900">Why Stay With Us?</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="p-4">🏠 <p class="font-bold">Deluxe AC Rooms</p></div>
+            <div class="p-4">🕒 <p class="font-bold">24/7 Check-in</p></div>
+            <div class="p-4">🚗 <p class="font-bold">Free Parking</p></div>
+            <div class="p-4">📍 <p class="font-bold">Prime Location</p></div>
+        </div>
+    </section>
+
+    <div id="install-banner" class="fixed bottom-0 w-full bg-blue-900 text-white p-4 text-center hidden">
+        <p>Add CM Residency to your home screen?</p>
+        <button onclick="installApp()" class="mt-2 bg-yellow-500 text-black px-4 py-1 rounded">Install App</button>
+    </div>
+
+    <script>
+        // Simple PWA Script
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js');
+        }
+    </script>
+</body>
+</html>
